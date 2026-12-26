@@ -12,7 +12,7 @@
 | --- | --- |
 | [**chaly27-site**](https://github.com/chaly27yhy/chaly27-site) | **茶理的小站** —— 原生 HTML / CSS / JS 写的个人主页，收着游戏展柜、Steam 表情小电视、摸鱼录屏、追番片单和能拖动、会按栏目打招呼的看板娘（[在线逛逛](https://chaly27yhy.github.io/chaly27-site/)） |
 | [**nte-rag**](https://github.com/chaly27yhy/nte-rag) | **《异环》非官方中文知识助手** —— Windows 免安装桌面工具，支持离线直查角色与弧盘、横向对比、版本时间线与多源对照（[项目主页](https://chaly27yhy.github.io/nte-rag/)） |
-| [**nte-auto-music**](https://github.com/chaly27yhy/nte-auto-music) | **《异环》钢琴与吉他自动弹奏工具箱** —— 纯 Python / tkinter 图形界面、零第三方依赖，支持 MIDI / 简谱弹琴、吉他 36 键与和弦/品格圆盘自动配和弦 |
+| [**nte-auto-music**](https://github.com/chaly27yhy/nte-auto-music) | **《异环》钢琴与吉他自动弹奏工具箱** —— 纯 Python / tkinter 图形界面、零第三方依赖，支持 MIDI / 简谱弹琴、吉他 36 键与和弦/品格圆盘自动配和弦（[Windows 便携版下载](https://github.com/chaly27yhy/nte-auto-music/releases/latest) · [零基础教程](https://github.com/chaly27yhy/nte-auto-music/blob/main/docs/quickstart.md)） |
 
 ## 平时在干嘛
 
